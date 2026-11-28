@@ -1,0 +1,13 @@
+# Pinned to the exact versions that produced the notebook results (Python 3.13.18)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+joblib==1.6.0
+pydantic==2.14.2
+fastapi==0.141.1
+uvicorn==0.54.0
+httpx==0.28.1
+pytest==8.4.2
+matplotlib==3.10.0
+seaborn==0.13.2

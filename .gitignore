@@ -1,0 +1,21 @@
+@'
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw data (large; downloaded from Kaggle, see README)
+data/raw/
+
+# Runtime logs
+outputs/uvicorn_*.log
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+'@ | Set-Content -Encoding utf8 .gitignore

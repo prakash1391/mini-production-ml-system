@@ -1,0 +1,55 @@
+{
+  "model_name": "bfsi_realtime_fraud_histgradientboosting",
+  "champion": "HistGradientBoosting",
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-11-28T18:39:38.507845+00:00",
+  "random_seed": 42,
+  "champion_selection_rule": "val_cost",
+  "optimal_threshold": 0.014849,
+  "fallback_threshold": 0.48,
+  "high_risk_block_threshold": 0.85,
+  "amt_guardrail": 4767.77,
+  "id_column": "trans_num",
+  "feature_columns": [
+    "amt",
+    "city_pop",
+    "trans_hour",
+    "trans_dayofweek",
+    "cardholder_age",
+    "geo_distance_km",
+    "is_night_tx",
+    "category",
+    "gender",
+    "state"
+  ],
+  "numeric_features": [
+    "amt",
+    "city_pop",
+    "trans_hour",
+    "trans_dayofweek",
+    "cardholder_age",
+    "geo_distance_km"
+  ],
+  "binary_features": [
+    "is_night_tx"
+  ],
+  "categorical_features": [
+    "category",
+    "gender",
+    "state"
+  ],
+  "artifact_sha256": "f113ccbe4a23b80999559facf4b5cd801c4e8b040d5e7262dbd2aa43bfea7f33",
+  "holdout_test_metrics": {
+    "pr_auc": 0.65642,
+    "roc_auc": 0.99341,
+    "f1_macro": 0.76271,
+    "loss_saved_pct": 88.88
+  },
+  "library_versions": {
+    "python": "3.13.17",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "joblib": "1.6.0"
+  }
+}

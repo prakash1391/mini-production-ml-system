@@ -1,0 +1,13 @@
+{
+  "trans_num": "TXN_EDGE_001",
+  "amt": -5.0,
+  "city_pop": 151785,
+  "trans_hour": 14,
+  "trans_dayofweek": 2,
+  "is_night_tx": 0,
+  "cardholder_age": 38.5,
+  "geo_distance_km": 18.4,
+  "category": "grocery_pos",
+  "gender": "F",
+  "state": "CA"
+}
